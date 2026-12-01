@@ -913,7 +913,7 @@ html body #game-page .control-panel button{white-space:nowrap;word-break:keep-al
             { index: 35, page: 7, taigi: "熱人", tailo: "jua̍h--lâng", chinese: "夏天", example: "熱人的果子較好食", parts: ["熱人", "的果子", "較", "好食"] },
             { index: 36, page: 7, taigi: "燒唿唿", tailo: "sio-hut-hut", chinese: "酷熱", example: "來一碗燒唿唿的仙草", parts: ["來一碗", "燒唿唿", "的", "仙草"] },
             { index: 37, page: 7, taigi: "佮", tailo: "kah", chinese: "和", example: "你佮我來去拍籃球", parts: ["你", "佮我", "來去", "拍籃球"] },
-            { index: 38, page: 7, taigi: "寒人", tailo: "kuânn--lâng", chinese: "冬天", example: "寒人的天氣賜人擋袂牢", parts: ["寒人", "的天氣", "賜人", "擋袂牢"] },
+            { index: 38, page: 7, taigi: "寒人", tailo: "kuânn--lâng", chinese: "冬天", example: "寒人的天氣使人擋袂牢", parts: ["寒人", "的天氣", "使人", "擋袂牢"] },
             { index: 39, page: 7, taigi: "冷sih-sih", tailo: "冷sih-sih", chinese: "寒冷", example: "外口真正冷sih-si̍h", parts: ["外口", "真正", "冷sih-si̍h", ""] },
             { index: 40, page: 7, taigi: "有當時仔", tailo: "ū-tang-sî-á", chinese: "有時候", example: "彼隻狗有當時仔會出現", parts: ["彼隻狗", "有當時仔", "會", "出現"] },
             { index: 41, page: 7, taigi: "物件", tailo: "mi̍h-kiānn", chinese: "東西", example: "好的物件人人愛", parts: ["好的", "物件", "人人", "愛"] },
@@ -1451,7 +1451,7 @@ html body #g3 .g3-start:disabled{cursor:not-allowed;background:transparent!impor
  var sub=txt('h2,.menu-sub-title,.subtitle');var m=sub.match(/第\s*\d.*$/);if(m)sub=m[0];
  /* 冊別（由網址代號判斷） */
  var book='',pm=location.pathname.match(/\/(CHINPING|KANGHSUAN|CHUANHWA|YUDA)-B(\d+)\//);
- if(pm){var B={'YUDA-B1':'育達全1冊','YUDA-B2':'育達創世紀全1冊'},P={CHINPING:'真平',KANGHSUAN:'康軒',CHUANHWA:'全華',YUDA:'育達'};book=B[pm[1]+'-B'+pm[2]]||(P[pm[1]]+'第'+pm[2]+'冊');}
+ if(pm){var B={'YUDA-B1':'育達全1冊','YUDA-B2':'育達創世紀全1冊','YUDA-B3':'育達長鴻第1冊','YUDA-B4':'育達長鴻第2冊','YUDA-B5':'育達長鴻第3冊','YUDA-B6':'育達長鴻第4冊'},P={CHINPING:'真平',KANGHSUAN:'康軒',CHUANHWA:'全華',YUDA:'育達'};book=B[pm[1]+'-B'+pm[2]]||(P[pm[1]]+'第'+pm[2]+'冊');}
  /* 找原本元件 */
  var cntGrp=menu.querySelector('.qty-grid,.question-count-grid,#count-selection');
  if(!cntGrp){var b5=menu.querySelector('#count5');cntGrp=b5&&b5.parentElement;}
